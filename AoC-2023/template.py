@@ -8,8 +8,22 @@ def solve(input_file):
 
 
 def main():
-    with open("input.txt", "r") as f:
-        print(solve(f))
+    test = True
+    # test = False
+
+    if test:
+        file_name = "dx/dx-p1-sample.txt"
+    else:
+        file_name = "dx/dx-p1.txt"
+
+    expected_solution = 0
+
+    with open(file_name, "r") as f:
+        solution = solve(f)
+        print(solution)
+
+        if test:
+            assert solution == expected_solution
 
 
 if __name__ == "__main__":
