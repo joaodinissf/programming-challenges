@@ -209,3 +209,8 @@ pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/macos,vscode,python
 n
+
+# Advent of Code puzzle inputs (not to be shared publicly)
+aoc/**/*.input.txt
+aoc/**/*.input.*.txt
+aoc/2023/**/*.txt
