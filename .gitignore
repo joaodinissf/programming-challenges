@@ -214,3 +214,4 @@ n
 aoc/**/*.input.txt
 aoc/**/*.input.*.txt
 aoc/2023/**/*.txt
+aoc/*/inputs/
